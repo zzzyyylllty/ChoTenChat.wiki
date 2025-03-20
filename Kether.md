@@ -264,7 +264,7 @@ Example:
 
 **All:**Check if _**ALL**_ of the return values in the operation list contain **true**.
 
-Speak in human language: Execute all actions once, and if all results is true, return true (for any).
+Speak in human language: Execute all actions once, and if all results is true, return true (for all).
 
 * all {action list}
 
