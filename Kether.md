@@ -64,7 +64,7 @@ So you can use `tell papi "Player Name is %player_name%"`, `command papi "say %p
 
 [What Is Minimessage?](https://docs.advntr.dev/minimessage/index.html)
 
-If you are a legacy of an old version, you can use tell color "&aTEST" to use the color codes of the old version. But please remember that the Adventure platform we are using does not support it, so when you try to use `/chotenchat api eval tell color "&atest"`, an error will be thrown, which is normal. In practical situations, it may be usable, but we cannot guarantee it!
+If you are a legacy of an old version, you can use `tell color "&aTEST"` to use the color codes of the old version. But please remember that the Adventure platform we are using does not support it, so when you try to use `/chotenchat api eval tell color "&atest"`, an error will be thrown, which is normal. In practical situations, it may be usable, but we cannot guarantee it!
 
 You can use minimessage tell by `minitell {action}`.
 
@@ -86,4 +86,4 @@ fun actionMiniTell() = combinationParser {
 }
 ```
 
-It is a shared action provided by ChoTenChat. This means you can use it in other places including Kether script execution. But we do not recommend it because the ChoTenChat plugin may be removed by you or the version may not be supported, in which case Minitell will become invalid. **Please use tell color elsewhere.**
+It is a shared action provided by ChoTenChat. This means you can use it in other places including Kether script execution. But we do not recommend it because the ChoTenChat plugin may be removed by you or the version may not be supported, in which case Minitell will become invalid. **Please use `tell color` elsewhere.**
