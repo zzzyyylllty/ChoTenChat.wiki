@@ -216,7 +216,7 @@ You can use Join action to merge all return values from the action list into a s
 
 * `join {action list} [by {token}]`
 
-Ex:
+Example:
 
 * `minitell inline ""<yellow>The AmeChan Name's aliases: <aqua>{{ join [ OMGkawaiiAngel-chan Chouzetsu Saikawa Tenshi-chan Choten-chan raincandy_U x_angelkawaii_x Abyss@fmPf1KVp6 Rain ] by "<gray>, <aqua>" }}""`
 
@@ -224,3 +224,14 @@ Ex:
 
 > [!TIP]
 > You can use multiple quotation marks for priority classification to avoid incorrect parsing between different quotation marks.
+
+### Permission
+
+Use the return value of the action as permission to determine whether the executor holds the permission.
+
+* `perm {action}`
+* `permission {action}`
+
+You can Use with If, right? Example:
+
+* `if permission "needy.girl.overdose" then minitell "<green>Have Permission" else minitell "<red>Haven't Permission"`
