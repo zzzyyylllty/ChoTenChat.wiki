@@ -255,7 +255,7 @@ What if we have to simultaneously judge multiple conditions and only need to sat
 
 Speak in human language: Execute all actions once, and if any result is true, return true (for any).
 
-* any {action list}
+* `any {action list}`
 
 Example:
 
@@ -273,7 +273,7 @@ Example:
 
 Speak in human language: Execute all actions once, and if all results is true, return true (for all).
 
-* all {action list}
+* `all {action list}`
 
 Example:
 
@@ -285,6 +285,40 @@ Example:
 
 > [!TIP]
 > Do not forget player chat 255 characters limit.
+
+### Async
+
+Execute actions in asynchronous plans that are not subject to lifecycle control.
+
+After the program runs, all unfinished Async actions will be closed directly.
+
+Example:
+
+* `async { tell "I love..." sleep 1s tell "And ChoTenChan" } tell "AmeChan"`
+
+Will only tell:
+
+* `I love...`
+* `AmeChan`
+
+(No `And ChoTenChan`,becaust the program ended, the async closed directly.)
+
+![QQ_1742509578774](https://github.com/user-attachments/assets/58db06f3-e3c4-4822-a6c0-c3a31c8c6701)
+
+### While
+
+* `while <condition> then <repeat until condition is false>`
+
+Example:
+
+* `while player sneaking then { tell sneaking sleep 1s }`
+* `while check papi "%player_health%" <= 6 then { minitell papi "<red>Your health is %player_health%,it's low,healing 1 HP..." player health add 1 }`
+
+![QQ_1742509224087](https://github.com/user-attachments/assets/a7de37ab-b5da-44eb-a14c-b60144d8a0bd)
+
+> [!CAUTION]
+> Never run action contains **sleep in main(Sync) thread**!
+
 ## End
 
 Now you should learned basic usage of Kether. But remember, the kether is very powerful.
