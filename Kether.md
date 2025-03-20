@@ -17,8 +17,8 @@ Let's get started!
 
 ChoTenChat provides a convenient command for testers to easily execute Kether scripts.
 
-* Execute by command's executor: `/chotenchat api eval <script>` (or `/chotenchatapi eval <script>`)
-* Execute by a selected player: `/chotenchat api evalByPlayer <player> <script>` (or `/chotenchatapi evalByPlayer <player> <script>`)
+* Execute by command's executor: `/chotenchat api eval <script>` (or `/chatapi eval <script>`)
+* Execute by a selected player: `/chotenchat api evalByPlayer <player> <script>` (or `/chatapi evalByPlayer <player> <script>`)
 
 ## Simple
 
@@ -263,7 +263,9 @@ Example:
 * `any [ false false false false true ]` // Returns TRUE (Because have an action return true)
 * `any [ check 1 == 2 check 114 == 514 ]` // Returns FALSE (Because have NOT any action return true)
 * `if any [ check 1 == 1 check 2 == 2 ] then minitell "Any judgment passed."` // ANY return TRUE, send _Any judgment passed_ message.
-* `if any [ check papi "%player_name%" == "AmeChan" check papi "%player_name%" == "ChoTenChan" ] then minitell "Any judgment passed."` // If My name is AmeChan or ChoTenChan send _Any judgment passed_ message.
+* `if any [ check papi "%player_name%" == "AmeChan" check papi "%player_name%" == "ChoTenChan" ] then minitell papi "<green>My name is <aqua>%player_name%</aqua> ,I am AmeChan or ChoTenChan." else minitell "<red>I am not AmeChan or ChoTenChan."` // If My name is AmeChan or ChoTenChan send _My name is %player_name%,I am AmeChan or ChoTenChan._ message, otherwise send _I am not AmeChan or ChoTenChan._.
+
+![QQ_1742506678669](https://github.com/user-attachments/assets/ac060a9e-88dd-4977-8287-219691ee78e6)
 
 #### All
 
@@ -277,4 +279,10 @@ Example:
 
 * `all [ false true ]` // Returns TRUE (Because have all action return true)
 * `all [ true true true true false ]` // Returns FALSE (Because have an action return false)
-* `if all [ check papi "%player_name%" == "AmeChan" check papi "%player_health%" >= 20 ] then minitell "All judgment passed."` // If My name is AmeChan and health >= 20 send _All judgment passed_ message.
+* `if all [ check papi "%player_name%" == "AmeChan" check papi "%player_health%" >= 20 ] then minitell papi "My name is %player_name%,my health is %player_health%, My name is AmeChan and health >=20" else minitell "Im not Ame or Health NOT >=20"` // If My name is AmeChan and health >= 20 send _My name is %player_name%,my health is %player_health%, My name is AmeChan and health >=20_ message else send _Im not Ame or Health NOT >=20"_.
+
+![QQ_1742506962900](https://github.com/user-attachments/assets/55d969be-adec-4ea4-b8cf-656edbe493c8)
+
+
+> [!TIP]
+> Do not forget player chat 255 characters limit.
