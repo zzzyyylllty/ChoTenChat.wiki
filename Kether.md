@@ -1,5 +1,7 @@
 # What is Kether?
 
+![1b5ea41d77335a34891391c2ed04bbe0](https://github.com/user-attachments/assets/da12e1d4-5d3f-4959-9a46-5ef76680b397)
+
 _Kether is a scripting language built into the TabooLib framework, created by IzzelAliz. It can easily implement various functions (such as sending action bar or title information, changing player game mode, obtaining variables, etc.), and it also has a good extension API, which can make it easier for other developers to develop their own action statements._
 
 _It has been proven that developing one's own action statements is not an easy task, but learning statements is indeed very simple._
