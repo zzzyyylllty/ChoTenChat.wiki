@@ -38,3 +38,48 @@ How to solve that? easy. `tell "abc def ghi"` instead.
 ![QQ_1742425699075](https://github.com/user-attachments/assets/5da06674-81af-4733-a276-074e0e7ce756)
 
 excellent! You should now understand how to send messages to players. Let's continue.
+
+### returns
+
+The kether will use return values on the `ACTION`.
+
+You can look it here:
+
+![QQ_1742431048258](https://github.com/user-attachments/assets/8569dd64-a0b3-48e8-88d0-6ae30d715088)
+
+Action can be a script. For example:
+
+`color {action}` will return legacy formatted string.(Ex: `color "&a a test message"` returns `"§a a test message"`)
+
+So I can use `tell color "&aTEXT"`, it equals `tell "§aTEXT"`
+
+> [!CAUTION]
+> The legacy color code (§) is not supported on adventure platform.Use it will throw Exception.
+
+### Minimessage?
+
+[What Is Minimessage?](https://docs.advntr.dev/minimessage/index.html)
+
+If you are a legacy of an old version, you can use tell color "&aTEST" to use the color codes of the old version. But please remember that the Adventure platform we are using does not support it, so when you try to use `/chotenchat api eval tell color "&atest"`, an error will be thrown, which is normal. In practical situations, it may be usable, but we cannot guarantee it!
+
+You can use minimessage tell by `minitell {action}`.
+
+![QQ_1742430728098](https://github.com/user-attachments/assets/2590999a-ffce-4517-ad26-e9429f55b53a)
+
+* Example Kether Shell: `minitell "<gradient:#88bbff:#cc66ff:#ff6666>Ame-Chan love P-Chan forever."`
+
+```kotlin
+// Minitell Source Code
+@KetherParser(["minitell", "mtell"], shared = true)
+fun actionMiniTell() = combinationParser {
+    val mm = MiniMessage.miniMessage()
+    it.group(text()).apply(it) { str ->
+        now {
+            val sender = script().sender?.castSafely<CommandSender>()
+            (sender as Audience).sendMessage(mm.deserialize(str))
+        }
+    }
+}
+```
+
+It is a shared action provided by ChoTenChat. This means you can use it in other places including Kether script execution. But we do not recommend it because the ChoTenChat plugin may be removed by you or the version may not be supported, in which case Minitell will become invalid. **Please use tell color elsewhere.**
