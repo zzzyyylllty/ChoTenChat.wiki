@@ -56,9 +56,13 @@ So I can use `tell color "&aTEXT"`, it equals `tell "§aTEXT"`
 > [!CAUTION]
 > The legacy color code (§) is not supported on adventure platform.Use it will throw Exception.
 
+
 Another shell is `papi {action}`.You can use `papi "Player Name is %player_name%"` to parse placeholders in a string.
 
 So you can use `tell papi "Player Name is %player_name%"`, `command papi "say %player_name% Loves ChoTen-Chan."`, etc...
+
+> [!WARNING]
+> Please make sure you installed this Papi Expansion.
 
 ### Minimessage
 
@@ -150,7 +154,7 @@ looks complex. but we just need to know:
 
 So For Example ChoTenChan had 900000 followers yesterday and gained 100000 followers today. Currently, she has XXX Follers we can use:
 
-* minitell inline "<yellow>Now ChoTenChan has <aqua>{{ math + [ 900000 100000 ] }}</aqua> followers."
+* `minitell inline "<yellow>Now ChoTenChan has <aqua>{{ math + [ 900000 100000 ] }}</aqua> followers."`
 
 ![QQ_1742456572461](https://github.com/user-attachments/assets/f8f658c9-2b0a-4792-818c-3e3adb0de073)
 
@@ -158,6 +162,61 @@ variable version: `set yesterday to 900000 set today to 100000 minitell inline "
 
 ![QQ_1742456764621](https://github.com/user-attachments/assets/9bd01f0d-2848-4fdc-9d83-76f4af6d3bdd)
 
-### If & check
+### Check
 
-TODO
+check a value.
+
+Example:
+
+* `check papi "%player_name%" == "AmeChan"`
+* `check 3 >= 2` (Always True)
+
+> [!WARNING]
+> Please make sure you installed this Papi Expansion, too.
+
+> [!IMPORTANT]
+> The equal symbol **isn't =, it's ==**.
+
+If my player name is "AmeChan", it return true, otherwise false.
+
+![QQ_1742457344781](https://github.com/user-attachments/assets/e8912e58-e052-4e51-b296-cbabf9105295)
+
+### If
+
+OK,well,the most important part.
+
+* `if {action} then {action} [else {action}]`
+
+Looks complex,right? Explain:
+
+`if <condition> then <execute some script> else <otherwise execute some script>`
+
+Examples:
+
+* `if check papi "%player_name%" == "AmeChan" then minitell "<green>Good night,Ame Chan!" else minitell "<red>You are not Ame Chan!"`
+
+![QQ_1742457713867](https://github.com/user-attachments/assets/2db9962e-a87a-4a0e-859a-7d264feb3ddb)
+
+> [!IMPORTANT]
+> If you want to execute multiple statements simultaneously, please add curly braces to avoid confusion.
+> 
+> Example: `if true then { tell "first action" tell "second action" } else { tell "first else action" tell "second else action" }`
+
+### List
+
+The writing of the list is very common.
+
+* `[ <ListItem1> <ListItem2> <ListItem3> ... ]`
+
+You can use Join action to merge all return values from the action list into a string return, using spaces as separators by default.
+
+* `join {action list} [by {token}]`
+
+Ex:
+
+* `minitell inline ""<yellow>The AmeChan Name's aliases: <aqua>{{ join [ OMGkawaiiAngel-chan Chouzetsu Saikawa Tenshi-chan Choten-chan raincandy_U x_angelkawaii_x Abyss@fmPf1KVp6 Rain ] by "<gray>, <aqua>" }}""`
+
+![QQ_1742458832862](https://github.com/user-attachments/assets/1b9792bd-25db-498e-beba-fd098c4e3abb)
+
+> [!TIP]
+> You can use multiple quotation marks for priority classification to avoid incorrect parsing between different quotation marks.
