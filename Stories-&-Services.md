@@ -1,6 +1,6 @@
 # Services
 
-**ChoTenChat** is **Free to use**. and will be **Free Fowever**.
+**ChoTenChat** is **Free to use**. and will be **Free Forever**.
 
 However, you can donate for position support.
 
