@@ -235,3 +235,5 @@ Use the return value of the action as permission to determine whether the execut
 You can Use with If, right? Example:
 
 * `if permission "needy.girl.overdose" then minitell "<green>Have Permission" else minitell "<red>Haven't Permission"`
+
+![QQ_1742461104239](https://github.com/user-attachments/assets/fd2e5db9-7e33-4e67-8007-7c42ba7f1623)
