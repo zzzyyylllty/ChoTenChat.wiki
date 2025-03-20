@@ -1,6 +1,6 @@
 # What is Kether?
 
-_Kether is a scripting language built into the TabooLib framework, created by Mr. Hailuo. It can easily implement various functions (such as sending action bar or title information, changing player game mode, obtaining variables, etc.), and it also has a good extension API, which can make it easier for other developers to develop their own action statements._
+_Kether is a scripting language built into the TabooLib framework, created by IzzelAliz. It can easily implement various functions (such as sending action bar or title information, changing player game mode, obtaining variables, etc.), and it also has a good extension API, which can make it easier for other developers to develop their own action statements._
 
 _It has been proven that developing one's own action statements is not an easy task, but learning statements is indeed very simple._
 
@@ -39,7 +39,7 @@ How to solve that? easy. `tell "abc def ghi"` instead.
 
 excellent! You should now understand how to send messages to players. Let's continue.
 
-### returns
+### Return, Papi & Color
 
 The kether will use return values on the `ACTION`.
 
@@ -56,7 +56,11 @@ So I can use `tell color "&aTEXT"`, it equals `tell "§aTEXT"`
 > [!CAUTION]
 > The legacy color code (§) is not supported on adventure platform.Use it will throw Exception.
 
-### Minimessage?
+Another shell is `papi {action}`.You can use `papi "Player Name is %player_name%"` to parse placeholders in a string.
+
+So you can use `tell papi "Player Name is %player_name%"`, `command papi "%player_name% Loves ChoTen-Chan."`, etc...
+
+### Minimessage
 
 [What Is Minimessage?](https://docs.advntr.dev/minimessage/index.html)
 
