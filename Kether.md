@@ -270,6 +270,6 @@ Speak in human language: Execute all actions once, and if all results is true, r
 
 Example:
 
-* `any [ false true ]` // Returns TRUE (Because have all action return true)
-* `any [ true true true true false ]` // Returns FALSE (Because have an action return false)
-* `if any [ check papi "%player_name%" == "AmeChan" check papi "%player_health%" >= 20 ] then minitell "All judgment passed."` // If My name is AmeChan and health >= 20 send _All judgment passed_ message.
+* `all [ false true ]` // Returns TRUE (Because have all action return true)
+* `all [ true true true true false ]` // Returns FALSE (Because have an action return false)
+* `if all [ check papi "%player_name%" == "AmeChan" check papi "%player_health%" >= 20 ] then minitell "All judgment passed."` // If My name is AmeChan and health >= 20 send _All judgment passed_ message.
