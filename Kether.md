@@ -123,10 +123,14 @@ But how should this be used? Just a "sender"? Look below.
 ### Vars
 
 Example:
-* set test yes
-* set test to yes
+* `set test yes`
+* `set test to yes`
+* `&test` (get var "test"'s value)
 
 That's simple,yet?
+
+> [!IMPORTANT]
+> The variable will be **destroyed immediately when the Kether environment is shut down**. You can understand that after the statement is executed, the variable will not be stored.
 
 You can use this to show vars with the **inline**:
 
@@ -142,8 +146,8 @@ What should we do if we want to perform mathematical operations in Kether?
 
 Let's use math script.
 
-* math add [ 1 2 3 ]
-* math mul [ 1 2 3 ]
+* `math add [ 1 2 3 ]`
+* `math mul [ 1 2 3 ]`
 
 looks complex. but we just need to know:
 
