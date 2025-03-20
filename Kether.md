@@ -288,6 +288,7 @@ Example:
 
 ## Practise
 
+### Trmenu: Tell Message by left click
 > [!NOTE]
 > This practise required [TrMenu V3](https://hhhhhy.gitbook.io/trmenu-v3/)
 
@@ -312,3 +313,7 @@ Icons:
       left:
         - 'tell color "&bI LOVE AME-CHAN!"'
 ```
+
+Show:
+
+![QQ_1742507687336](https://github.com/user-attachments/assets/894c683c-5dc6-43f5-89a1-7ff717246f68)
