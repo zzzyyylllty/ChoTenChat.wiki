@@ -237,3 +237,23 @@ You can Use with If, right? Example:
 * `if permission "needy.girl.overdose" then minitell "<green>Have Permission" else minitell "<red>Haven't Permission"`
 
 ![QQ_1742461104239](https://github.com/user-attachments/assets/fd2e5db9-7e33-4e67-8007-7c42ba7f1623)
+
+## Advanced
+
+### Any & All
+
+What if we have to simultaneously judge multiple conditions and only need to satisfy one or all of them? Nested multiple layers of if? Of course not, we have a simpler method.
+
+**Any:** Check if all return values in the action list contain **true**.
+
+Speak in human language: Execute all actions once, and if there is true, return true (for any).
+
+* any {action list}
+
+Example:
+
+* `any [ false true ]` // Returns TRUE (Because have an action return true)
+* `any [ false false false false true ]` // Returns TRUE (Because have an action return true)
+* `any [ check 1 == 2 check 114 == 514 ]` // Returns FALSE (Because have NOT any action return true)
+* `if any [ check 1 == 1 check 2 == 2 ] then minitell "Any judgment passed."` // ANY return TRUE, send _Any judgment passed_ message.
+* `if any [ check papi "%player_name%" == "AmeChan" check papi "%player_name%" == "ChoTenChan" ] then minitell "Any judgment passed."` // If My name is AmeChan or ChoTenChan send _Any judgment passed_ message.
