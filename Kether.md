@@ -285,6 +285,16 @@ Example:
 
 > [!TIP]
 > Do not forget player chat 255 characters limit.
+## End
+
+Now you should learned basic usage of Kether. But remember, the kether is very powerful.
+
+You can look practise instance below.
+
+And I just tells <= 5% actions of kether.you can look all actions/shells below:
+
+> [!TIP]
+> [Kether Shell List](https://kether.tabooproject.org/list.html)
 
 ## Practise
 
