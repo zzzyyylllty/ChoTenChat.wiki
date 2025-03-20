@@ -283,6 +283,32 @@ Example:
 
 ![QQ_1742506962900](https://github.com/user-attachments/assets/55d969be-adec-4ea4-b8cf-656edbe493c8)
 
-
 > [!TIP]
 > Do not forget player chat 255 characters limit.
+
+## Practise
+
+> [!NOTE]
+> This practise required [TrMenu V3](https://hhhhhy.gitbook.io/trmenu-v3/)
+
+Build a icon,and left click will tell messages
+
+```
+Title: '&{#00DDFF}TEST MENU'
+
+Layout:
+  - '         '
+  - '    M    '
+  - '         '
+PlayerInventory: []
+Icons:
+  'M':
+    display:
+      material: structure_void{model-data=10000}
+      name: '&bClick to say!'
+      lore:
+        - '&7 JUST A LORE '
+    actions:
+      left:
+        - 'tell color "&bI LOVE AME-CHAN!"'
+```
