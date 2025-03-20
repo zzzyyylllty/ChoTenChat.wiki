@@ -244,9 +244,11 @@ You can Use with If, right? Example:
 
 What if we have to simultaneously judge multiple conditions and only need to satisfy one or all of them? Nested multiple layers of if? Of course not, we have a simpler method.
 
-**Any:** Check if all return values in the action list contain **true**.
+#### Any
 
-Speak in human language: Execute all actions once, and if there is true, return true (for any).
+**Any:**Check if _**ANY**_ of the return values in the operation list contain **true**.
+
+Speak in human language: Execute all actions once, and if any result is true, return true (for any).
 
 * any {action list}
 
@@ -257,3 +259,17 @@ Example:
 * `any [ check 1 == 2 check 114 == 514 ]` // Returns FALSE (Because have NOT any action return true)
 * `if any [ check 1 == 1 check 2 == 2 ] then minitell "Any judgment passed."` // ANY return TRUE, send _Any judgment passed_ message.
 * `if any [ check papi "%player_name%" == "AmeChan" check papi "%player_name%" == "ChoTenChan" ] then minitell "Any judgment passed."` // If My name is AmeChan or ChoTenChan send _Any judgment passed_ message.
+
+#### All
+
+**All:**Check if _**ALL**_ of the return values in the operation list contain **true**.
+
+Speak in human language: Execute all actions once, and if all results is true, return true (for any).
+
+* all {action list}
+
+Example:
+
+* `any [ false true ]` // Returns TRUE (Because have all action return true)
+* `any [ true true true true false ]` // Returns FALSE (Because have an action return false)
+* `if any [ check papi "%player_name%" == "AmeChan" check papi "%player_health%" >= 20 ] then minitell "All judgment passed."` // If My name is AmeChan and health >= 20 send _All judgment passed_ message.
