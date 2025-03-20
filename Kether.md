@@ -4,11 +4,11 @@ _Kether is a scripting language built into the TabooLib framework, created by Iz
 
 _It has been proven that developing one's own action statements is not an easy task, but learning statements is indeed very simple._
 
-> [!HINT]
+> [!TIP]
 > [Kether Shell List](https://kether.tabooproject.org/list.html)
-> 
+>
 > [Kether PlayGround](https://kether.tabooproject.org/list.html) (Unusable now)
-> 
+>
 > [Chinese Tutorial](https://nitwikit2.8aka.org/Java/process/maintenance/lang/kether/kether)
 
 Let's get started!
