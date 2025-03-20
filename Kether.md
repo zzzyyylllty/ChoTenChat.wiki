@@ -58,7 +58,7 @@ So I can use `tell color "&aTEXT"`, it equals `tell "§aTEXT"`
 
 Another shell is `papi {action}`.You can use `papi "Player Name is %player_name%"` to parse placeholders in a string.
 
-So you can use `tell papi "Player Name is %player_name%"`, `command papi "%player_name% Loves ChoTen-Chan."`, etc...
+So you can use `tell papi "Player Name is %player_name%"`, `command papi "say %player_name% Loves ChoTen-Chan."`, etc...
 
 ### Minimessage
 
