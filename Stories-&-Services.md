@@ -6,6 +6,8 @@ However, you can donate for position support.
 
 # Stories
 
-**ChoTenChat**'s name is from the [Needy Girl Overdose](https://needy-streamer-overload.fandom.com/wiki/) game's character [ChoTenChan](https://needy-streamer-overload.fandom.com/wiki/Ame-chan) ,the game by WSSPlayGround.
+Adhering to the tradition of naming Taboolib series with names that are not understood by specific circles...
 
-![3e4a41434b977aa649d473ccece4a46a_720](https://github.com/user-attachments/assets/045a5da2-2508-4763-a214-72cdb83da5d0)
+**ChoTenChat**'s name is from the [Needy Girl Overdose](https://needy-streamer-overload.fandom.com/wiki/) game's character [ChoTenChan](https://needy-streamer-overload.fandom.com/wiki/Ame-chan),and the game by WSSPlayGround.
+
+<img src="https://github.com/user-attachments/assets/045a5da2-2508-4763-a214-72cdb83da5d0" width="630px">
