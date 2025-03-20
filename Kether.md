@@ -246,7 +246,7 @@ What if we have to simultaneously judge multiple conditions and only need to sat
 
 #### Any
 
-**Any:**Check if _**ANY**_ of the return values in the operation list contain **true**.
+**Any:** Check if _**ANY**_ of the return values in the operation list contain **true**.
 
 Speak in human language: Execute all actions once, and if any result is true, return true (for any).
 
@@ -262,7 +262,7 @@ Example:
 
 #### All
 
-**All:**Check if _**ALL**_ of the return values in the operation list contain **true**.
+**All:** Check if _**ALL**_ of the return values in the operation list contain **true**.
 
 Speak in human language: Execute all actions once, and if all results is true, return true (for all).
 
