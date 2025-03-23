@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is remaking,please look new Kether page.
+
 # What is Kether?
 
 ![1b5ea41d77335a34891391c2ed04bbe0](https://github.com/user-attachments/assets/da12e1d4-5d3f-4959-9a46-5ef76680b397)
