@@ -1,4 +1,8 @@
 # What is Kether?
+
+> [!NOTE]
+> This tutorial **only introduces ChoTenTech and TabooLib native** actions.
+
 The **Kether** is not a plugin, it's a **scripting language** used by plugins developed using the **Taboolib framework** (such as TrMenu, TrChat, Adyeshach).
 
 Of course, ChoTenChat is also a product of Taboolib and, as expected, supports Kether.
@@ -19,7 +23,5 @@ Although it is not omnipotent, it can perform most of the things you want to per
 > * [Vulpecula](https://www.yuque.com/lanscarlos/vulpecula-wiki-v2) (Free)
 > * [Aboleth](https://xv5zac7cto.feishu.cn/docx/doxcnP4k0XN7IK7pcugdodQlJLh) (100 CNY)
 
-> [!NOTE]
-> This tutorial **only introduces ChoTenTech and TabooLib native** actions.
 # Prepare
 
