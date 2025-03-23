@@ -43,3 +43,84 @@ Result:
 
 * `ChotenChat -> Kether: xxx` tells you what script is running. We are running `tell "I love you,Ame Chan."`, right?
 * `ChotenChat -> Return: Kotlin1822.Unit` It tells you the return value of the script. In this script,it returnd UNIT (Nothing).
+
+> [!TIP]
+> The `Kether: xxx` and `Return:` will only show in using debug command (`/chatapi eval` etc.)
+> 
+> You can also use `/... evalSilent` or `/... evalByPlayerSilent` to run silently (without prompting)
+# Basic
+
+The Action, aka statements,It looks like:
+
+* tell {action}
+* color {action}
+
+the actions can be merged,such as:
+
+* tell color {action}
+
+## Tell
+
+Tell a message to sender.It's easy.just use:
+
+> tell {action} | send {action} | message {action}
+
+Example:
+
+* tell "But then, I had a great idea! I used F5!"
+
+> /chotenchat api eval tell "But then, I had a great idea! I used F5!"
+
+<img src="https://github.com/user-attachments/assets/5e9fb81a-c163-41fd-be22-ee01598973d4" height="300px">
+
+## Color
+
+If you only use `tell` to output colored sentences, you need to manually write Bukkit color symbols (&) as section breaks (§), which is too troublesome. Don't worry, the `color` action will solve this problem.
+
+> color[ed] {action}
+
+Examples:
+
+* color "&a I am ChoTenChan's fans."
+* color "&{GREEN} I am ChoTenChan's fans."
+* color "&{#7FB80E} I am ChoTenChan's fans."
+* color "&{000,255,000} I am ChoTenChan's fans."
+
+<img src="https://github.com/user-attachments/assets/dfc349e8-6ac4-4eff-acad-c17b426c26c9" height="200px">
+
+We can observe that the return value has changed. (To `§a I am ChoTenChan's fans`)
+
+And at this point,we can perform a tell operation using the return value (which is the string converted from the color code).
+
+* tell color "&a I am ChoTenChan's fans."
+
+Let's try it out:
+
+> /chatapi eval tell color "&a I am ChoTenChan's fans."
+
+<img src="https://github.com/user-attachments/assets/7f2da8c7-e963-4f8d-86d0-21d7044c7364" height="200px">
+
+> [!CAUTION]
+> The legacy color code (§) is not supported on adventure platform.Use it will throw Exception.
+
+## MiniTell
+
+Since Minimessage does not support old color codes, how can we convert them? 
+
+Don't worry, we have two options: one is to use `MiniTell`, and the other is to use `CompText`.
+
+> minitell {action}
+
+Examples:
+
+* minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"
+* minitell "<gradient:#66ccff:#ff0000>ChoTenChan Forever!"
+
+> /chatapi eval minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"
+
+<img src="https://github.com/user-attachments/assets/2db01210-86ea-46db-a6d3-6669fd1faebc" height="200px">
+
+> [!WARNING]
+> The `minitell` is provided by `ChoTenChat`. it's no longer usable if you deleted this plugin or plugin incomptable.
+
+I
