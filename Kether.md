@@ -92,11 +92,11 @@ We can observe that the return value has changed. (To `§a I am ChoTenChan's fan
 
 And at this point,we can perform a tell operation using the return value (which is the string converted from the color code).
 
-* tell color "&a I am ChoTenChan's fans."
+* `tell color "&a I am ChoTenChan's fans."`
 
 Let's try it out:
 
-> /chatapi eval tell color "&a I am ChoTenChan's fans."
+> `/chatapi eval tell color "&a I am ChoTenChan's fans."`
 
 <img src="https://github.com/user-attachments/assets/7f2da8c7-e963-4f8d-86d0-21d7044c7364" height="200px">
 
@@ -113,10 +113,10 @@ Don't worry, we have two options: one is to use `MiniTell`, and the other is to 
 
 Examples:
 
-* minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"
-* minitell "<gradient:#66ccff:#ff0000>ChoTenChan Forever!"
+* `minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"`
+* `minitell "<gradient:#66ccff:#ff0000>ChoTenChan Forever!"`
 
-> /chatapi eval minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"
+> `/chatapi eval minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"`
 
 <img src="https://github.com/user-attachments/assets/2db01210-86ea-46db-a6d3-6669fd1faebc" height="200px">
 
