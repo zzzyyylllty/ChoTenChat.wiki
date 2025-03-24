@@ -1,7 +1,7 @@
 # What is Kether?
 
 > [!NOTE]
-> This tutorial **only introduces ChoTenTech and TabooLib native** actions.
+> This tutorial **only introduces ChoTenChat and TabooLib native** actions.
 
 The **Kether** is not a plugin, it's a **scripting language** used by plugins developed using the **Taboolib framework** (such as TrMenu, TrChat, Adyeshach).
 
