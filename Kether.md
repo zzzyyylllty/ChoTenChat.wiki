@@ -29,8 +29,8 @@ Although it is not omnipotent, it can perform most of the things you want to per
 
 ChoTenChat provides a convenient command for testers to easily execute Kether scripts.
 
-* Execute by command's executor: `/chotenchat api eval <script>` (or `/chotenapi eval <script>`)
-* Execute by a selected player: `/chotenchat api evalByPlayer <player> <script>` (or `/chotenapi evalByPlayer <player> <script>`)
+* Execute by command's executor: `/chotenchat api eval <script>` (or `/chotenapi eval <script>` for all my plugins)
+* Execute by a selected player: `/chotenchat api evalByPlayer <player> <script>` (or `/chotenapi evalByPlayer <player> <script>` for all my plugins)
 
 ## Evaling ChoTen Kether Command
 
