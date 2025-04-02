@@ -1,3 +1,4 @@
+
 # What is Kether?
 
 > [!NOTE]
@@ -12,13 +13,13 @@ Although it is not omnipotent, it can perform most of the things you want to per
 > [!NOTE]
 > Kether Actions List:
 > * [Kether Actions](https://kether.tabooproject.org/list.html)
-> 
+>
 > Other Kether Tutorials:
 > * [Nitwikit](https://nitwikit.8aka.org/Java/lang/kether) (Chinese)
 > * [SacredCraft](https://www.yuque.com/sacredcraft/kether) (Chinese)
 > * [Feng Xi's unofficial TabooLib Dev Doc](https://taboolib.feishu.cn/wiki/PfrSw0c8VixY5NkeLuWcfYXNn4g) (For Developer,Chinese)
 > * [Feng Xi's unofficial TabooLib Dev Doc - Register Custom KetherAction](https://taboolib.feishu.cn/wiki/RYDWwwT4ZiOpsakCEyRcXWOjnu1) (For Developer,Chinese)
-> 
+>
 > Other Kether Script Expansion Plugins:
 > * [Vulpecula](https://www.yuque.com/lanscarlos/vulpecula-wiki-v2) (Free)
 > * [Aboleth](https://xv5zac7cto.feishu.cn/docx/doxcnP4k0XN7IK7pcugdodQlJLh) (100 CNY)
@@ -28,21 +29,21 @@ Although it is not omnipotent, it can perform most of the things you want to per
 
 ChoTenChat provides a convenient command for testers to easily execute Kether scripts.
 
-* Execute by command's executor: `/chotenchat api eval <script>` (or `/chatapi eval <script>`)
-* Execute by a selected player: `/chotenchat api evalByPlayer <player> <script>` (or `/chatapi evalByPlayer <player> <script>`)
+* Execute by command's executor: `/chotenchat api eval <script>` (or `/chotenapi eval <script>`)
+* Execute by a selected player: `/chotenchat api evalByPlayer <player> <script>` (or `/chotenapi evalByPlayer <player> <script>`)
 
 ## Evaling ChoTen Kether Command
 
-Example: 
-> /chatapi eval tell color "&6But then I had a great idea, I used F5"
+Example:
+> /chotenapi eval tell color "&6But then I had a great idea, I used F5"
 
 ![QQ_1743578408921](https://github.com/user-attachments/assets/6a91ebc8-e121-49bf-a78c-c5810b0c65e5)
 
 * `ChotenChat -> Return: Kotlin1822.Unit` It tells you the return value of the script. In this script,it returnd UNIT (Nothing).
 
 > [!TIP]
-> The `Return:` will only show in using ChoTen API command (`/chatapi eval` etc.)
-> 
+> The `Return:` will only show in using ChoTen API command (`/chotenapi eval` etc.)
+>
 > You can also use `/... evalSilent` or `/... evalByPlayerSilent` to run silently (without prompting)
 # Basic
 
@@ -65,7 +66,7 @@ Tell a message to sender.It's easy.just use:
 
 Example:
 
-> /chatapi eval tell "Sunk coster Sunken Costess"
+> /chotenapi eval tell "Sunk coster Sunken Costess"
 
 ![QQ_1743578645712](https://github.com/user-attachments/assets/f026998b-b1da-482a-8d25-1a05f6b7a863)
 
@@ -100,7 +101,7 @@ And at this point,we can perform a tell operation using the return value (which 
 
 Let's try it out:
 
-> `/chatapi eval tell color "&a Iam ChoTenChan's fans."`
+> `/chotenapi eval tell color "&a Iam ChoTenChan's fans."`
 
 ![QQ_1743578702524](https://github.com/user-attachments/assets/fdd64a4d-abf1-45ac-998d-8cc2d80063a9)
 
@@ -115,7 +116,7 @@ Tell a message to sender.It's easy.just use:
 
 Example:
 
-> /chatapi eval papi "%player_name%"
+> /chotenapi eval papi "%player_name%"
 
 ![QQ_1743579269281](https://github.com/user-attachments/assets/d176d971-c192-4338-be9f-ce88c7a51144)
 
@@ -139,7 +140,7 @@ Examples:
 >
 > `minitell "<gradient:#66ccff:#ff0000>ChoTenChan Forever!"`
 
-> `/chatapi eval minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"`
+> `/chotenapi eval minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"`
 
 ![QQ_1743578850053](https://github.com/user-attachments/assets/8c9d8da1-1044-4791-a24f-91de604b41e5)
 
@@ -162,7 +163,7 @@ Examples:
 
 > `tell inline "You are {{ sender }}."`
 
-> `/chatapi eval tell inline "You are {{ sender }}."`
+> `/chotenapi eval tell inline "You are {{ sender }}."`
 
 ![QQ_1743579553385](https://github.com/user-attachments/assets/29c3d527-d1eb-44a6-8e1f-1534d8986047)
 
@@ -173,21 +174,21 @@ It can also be used to display the results of some mathematical operations, whic
 ## Variables
 
 > set test yes (set variable `test`'s value to `yes`)
-> 
+>
 > set test to yes 
-> 
+>
 > &test (get var "test"'s value)
 
 > [!IMPORTANT]
 > The variable will be **destroyed immediately** when the **Kether environment** is shut down.
-> 
+>
 > You can understand that after the statement is executed, the variable **will not be stored**.
 
 Do you remember `inline`? It can used here.
 
 > set amebirth to 20000505 set chotenbirth to 20000707 minitell **inline** "<dark_purple>AmeBirth: <yellow>{{ &amebirth }} <aqua>ChoTenBirth: <yellow>{{ &chotenbirth }}"
 
-> /chatapi eval set amebirth to 20000505 set chotenbirth to 20000707 minitell **inline** "<dark_purple>AmeBirth: <yellow>{{ &amebirth }} <aqua>ChoTenBirth: <yellow>{{ &chotenbirth }}"
+> /chotenapi eval set amebirth to 20000505 set chotenbirth to 20000707 minitell **inline** "<dark_purple>AmeBirth: <yellow>{{ &amebirth }} <aqua>ChoTenBirth: <yellow>{{ &chotenbirth }}"
 
 ![QQ_1743579914225](https://github.com/user-attachments/assets/97e6b76d-b4d0-4fa7-8b4a-80fc4fc84819)
 
@@ -204,9 +205,9 @@ Let's use math script.
 looks complex. but we just need to know:
 
 > math + [ 1000 5000 ] = return ( 1000 + 5000 )
-> 
+>
 > math - [ 10000 5000 ] = return ( 10000 - 5000 )
-> 
+>
 > math * [ 1 2 3 ] = return ( 1 * 2 * 3 )
 >
 > math / [ 5000 50 50 ] = return ( 5000 / 50 / 50 )
@@ -215,13 +216,13 @@ So For Example ChoTenChan had 900000 + 100000 followers , we can use this to cal
 
 > math + [ 900000 100000 ]
 
-> /chatapi eval math + [ 900000 100000 ]
+> /chotenapi eval math + [ 900000 100000 ]
 
 ![QQ_1743580169189](https://github.com/user-attachments/assets/c8ee084b-aae5-4c4d-a920-85792f1020b9)
 
 > minitell inline "<yellow>Now ChoTenChan has <aqua>{{ math + [ 900000 100000 ] }}</aqua> followers."
 
-> /chatapi eval minitell inline "<yellow>Now ChoTenChan has <aqua>{{ math + [ 900000 100000 ] }}</aqua> followers."
+> /chotenapi eval minitell inline "<yellow>Now ChoTenChan has <aqua>{{ math + [ 900000 100000 ] }}</aqua> followers."
 
 ![QQ_1743580244651](https://github.com/user-attachments/assets/44caf654-9dae-41e7-b621-81fd1e071e1f)
 
@@ -232,11 +233,11 @@ So For Example ChoTenChan had 900000 + 100000 followers , we can use this to cal
 Example:
 
 > command "say Super Super!" - Normal Command (as Player)
-> 
+>
 > command "say Super Super!" as op - OP Command (as Player as OP)
-> 
+>
 > command papi "say Express %player_name%!" - Solve papi
-> 
+>
 > command "say Expression From Console!" as console - Execute command as console
 
 > [!WARNING]
