@@ -86,6 +86,9 @@ Examples:
 * color "&{#7FB80E} I am ChoTenChan's fans."
 * color "&{000,255,000} I am ChoTenChan's fans."
 
+> [!CAUTION]
+> Minimessage Platform Not Support legacy color code.
+
 <img src="https://github.com/user-attachments/assets/dfc349e8-6ac4-4eff-acad-c17b426c26c9" height="200px">
 
 We can observe that the return value has changed. (To `§a I am ChoTenChan's fans`)
@@ -102,6 +105,7 @@ Let's try it out:
 
 > [!CAUTION]
 > The legacy color code (§) is not supported on adventure platform.Use it will throw Exception.
+> From Version 0.2.1 ChoTenChat no longer support it.
 
 ## MiniTell
 
