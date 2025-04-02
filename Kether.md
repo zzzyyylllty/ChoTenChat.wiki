@@ -34,14 +34,13 @@ ChoTenChat provides a convenient command for testers to easily execute Kether sc
 ## Evaling ChoTen Kether Command
 
 Example: 
-* `/chotenchat api eval tell "I love you,Ame Chan."`
-* `/chatapi eval tell "I love you,Ame Chan."`
+> `/chotenchat api eval tell "I love you,Ame Chan."`
+> `/chatapi eval tell "I love you,Ame Chan."`
 
 Result:
 
 ![QQ_1742706780595](https://github.com/user-attachments/assets/1c63e4ff-3986-4987-afa7-991bfd25e8f5)
 
-* `ChotenChat -> Kether: xxx` tells you what script is running. We are running `tell "I love you,Ame Chan."`, right?
 * `ChotenChat -> Return: Kotlin1822.Unit` It tells you the return value of the script. In this script,it returnd UNIT (Nothing).
 
 > [!TIP]
@@ -52,12 +51,12 @@ Result:
 
 The Action, aka statements,It looks like:
 
-* tell {action}
-* color {action}
+> tell {action}
+> color {action}
 
 the actions can be merged,such as:
 
-* tell color {action}
+> tell color {action}
 
 ## Tell
 
@@ -67,7 +66,7 @@ Tell a message to sender.It's easy.just use:
 
 Example:
 
-* tell "But then, I had a great idea! I used F5!"
+> tell "But then, I had a great idea! I used F5!"
 
 > /chotenchat api eval tell "But then, I had a great idea! I used F5!"
 
@@ -81,13 +80,10 @@ If you only use `tell` to output colored sentences, you need to manually write B
 
 Examples:
 
-* color "&a I am ChoTenChan's fans."
-* color "&{GREEN} I am ChoTenChan's fans."
-* color "&{#7FB80E} I am ChoTenChan's fans."
-* color "&{000,255,000} I am ChoTenChan's fans."
-
-> [!CAUTION]
-> Minimessage Platform Not Support legacy color code.
+> color "&a I am ChoTenChan's fans."
+> color "&{GREEN} I am ChoTenChan's fans."
+> color "&{#7FB80E} I am ChoTenChan's fans."
+> color "&{000,255,000} I am ChoTenChan's fans."
 
 <img src="https://github.com/user-attachments/assets/dfc349e8-6ac4-4eff-acad-c17b426c26c9" height="200px">
 
@@ -95,7 +91,7 @@ We can observe that the return value has changed. (To `§a I am ChoTenChan's fan
 
 And at this point,we can perform a tell operation using the return value (which is the string converted from the color code).
 
-* `tell color "&a I am ChoTenChan's fans."`
+> `tell color "&a I am ChoTenChan's fans."`
 
 Let's try it out:
 
@@ -117,8 +113,8 @@ Don't worry, we have two options: one is to use `MiniTell`, and the other is to 
 
 Examples:
 
-* `minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"`
-* `minitell "<gradient:#66ccff:#ff0000>ChoTenChan Forever!"`
+> `minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"`
+> `minitell "<gradient:#66ccff:#ff0000>ChoTenChan Forever!"`
 
 > `/chatapi eval minitell "<gradient:#66ccff:#ff00ff>ChoTenChan Forever!"`
 
