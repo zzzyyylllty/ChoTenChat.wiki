@@ -17,8 +17,7 @@ Although it is not omnipotent, it can perform most of the things you want to per
 > Other Kether Tutorials:
 > * [Nitwikit](https://nitwikit.8aka.org/Java/lang/kether) (Chinese)
 > * [SacredCraft](https://www.yuque.com/sacredcraft/kether) (Chinese)
-> * [Feng Xi's unofficial TabooLib Dev Doc](https://taboolib.feishu.cn/wiki/PfrSw0c8VixY5NkeLuWcfYXNn4g) (For Developer,Chinese)
-> * [Feng Xi's unofficial TabooLib Dev Doc - Register Custom KetherAction](https://taboolib.feishu.cn/wiki/RYDWwwT4ZiOpsakCEyRcXWOjnu1) (For Developer,Chinese)
+> * [Register Custom KetherAction](https://taboolib.feishu.cn/wiki/RYDWwwT4ZiOpsakCEyRcXWOjnu1) (For Developer,Chinese)
 >
 > Other Kether Script Expansion Plugins:
 > * [Vulpecula](https://www.yuque.com/lanscarlos/vulpecula-wiki-v2) (Free)
@@ -90,7 +89,7 @@ Examples:
 
 We can observe that the return value has changed. 
 
-> [!INFO]
+> [!NOTE]
 > It's actually To `§a I am ChoTenChan's fans`
 >
 > The ChoTenChat output will replace legacy color code for compable minimessage platform
